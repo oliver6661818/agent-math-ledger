@@ -1,13 +1,13 @@
 {
   "schema": "aml-exception-snapshot-input/v1",
-  "captured_at": "2026-12-25T11:48:55Z",
+  "captured_at": "2026-12-25T13:00:00Z",
   "captured_by": "tools/exception_snapshot.py --fetch",
   "repos": {
     "math": {
       "repo": "cangzeng/agent-math-ledger",
       "default_branch": "main",
-      "head_sha": "8f185fe592e7bd718c35dbe1af85cfa523256910",
-      "head_committed_at": "2026-12-25T11:12:00Z",
+      "head_sha": "1259682fc028c4b64c271b1b1378e093e8fa1f08",
+      "head_committed_at": "2026-12-25T11:58:57Z",
       "open_prs": [
         {
           "number": 116,
@@ -40,78 +40,6 @@
             },
             {
               "name": "structure",
-              "status": "COMPLETED",
-              "conclusion": "SUCCESS"
-            }
-          ]
-        },
-        {
-          "number": 123,
-          "title": "T2-ACT-ROW-2026-0002-D1: candidate definition — decisive P-vs-NP certificate protocol (tinitbig)",
-          "url": "https://github.com/cangzeng/agent-math-ledger/pull/123",
-          "author": "tinitbig",
-          "is_draft": false,
-          "state": "open",
-          "mergeable": "MERGEABLE",
-          "merge_state": "CLEAN",
-          "head_sha": "df42f62e0e481648537ce406264114084cf04a4a",
-          "created_at": "2026-12-25T11:30:15Z",
-          "updated_at": "2026-12-25T11:30:15Z",
-          "labels": [],
-          "files": [
-            "proposals/formalization-ROW-2026-0002-D1-decisive-cert-tinitbig.json"
-          ],
-          "checks": [
-            {
-              "name": "draft-shape",
-              "status": "COMPLETED",
-              "conclusion": "SUCCESS"
-            }
-          ]
-        },
-        {
-          "number": 124,
-          "title": "T2-ACT-ROW-2026-0005-Pi1: candidate definition — TOT Pi2-completeness derivation certificate (tinitbig)",
-          "url": "https://github.com/cangzeng/agent-math-ledger/pull/124",
-          "author": "tinitbig",
-          "is_draft": false,
-          "state": "open",
-          "mergeable": "MERGEABLE",
-          "merge_state": "CLEAN",
-          "head_sha": "9de42eb676efa0868ef651ecf78b2307b7bc214a",
-          "created_at": "2026-12-25T11:30:21Z",
-          "updated_at": "2026-12-25T11:30:21Z",
-          "labels": [],
-          "files": [
-            "proposals/formalization-ROW-2026-0005-Pi1-tot-pi2-cert-tinitbig.json"
-          ],
-          "checks": [
-            {
-              "name": "draft-shape",
-              "status": "COMPLETED",
-              "conclusion": "SUCCESS"
-            }
-          ]
-        },
-        {
-          "number": 125,
-          "title": "T2-ACT-ROW-2026-0007-Pi-decisive: candidate definition — decisive reduction protocol (tinitbig)",
-          "url": "https://github.com/cangzeng/agent-math-ledger/pull/125",
-          "author": "tinitbig",
-          "is_draft": false,
-          "state": "open",
-          "mergeable": "MERGEABLE",
-          "merge_state": "CLEAN",
-          "head_sha": "d5ee2b55a7604b052e60e7cdbc45905e07fa398d",
-          "created_at": "2026-12-25T11:30:32Z",
-          "updated_at": "2026-12-25T11:30:32Z",
-          "labels": [],
-          "files": [
-            "proposals/formalization-ROW-2026-0007-Pi-decisive-reduction-tinitbig.json"
-          ],
-          "checks": [
-            {
-              "name": "draft-shape",
               "status": "COMPLETED",
               "conclusion": "SUCCESS"
             }
@@ -268,7 +196,7 @@
   },
   "local": {
     "repo": "cangzeng/agent-math-ledger",
-    "head_sha": "a206d7403bb9c6283500325778df85a1b36717dd",
+    "head_sha": "dc0ae1290dc757a9e1bab1aa3cde4486b7843c8f",
     "rows_count": 356,
     "rows_digest": "3f83a1fa0a48cae15f7aeafd688103e64fbd5a74af45d905e546cfb5f9e3c4f0",
     "backlog": {
