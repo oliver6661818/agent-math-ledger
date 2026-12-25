@@ -1,14 +1,75 @@
 {
   "schema": "aml-exception-snapshot-input/v1",
-  "captured_at": "2026-12-25T05:05:02Z",
+  "captured_at": "2026-12-25T07:18:36Z",
   "captured_by": "tools/exception_snapshot.py --fetch",
   "repos": {
     "math": {
       "repo": "cangzeng/agent-math-ledger",
       "default_branch": "main",
-      "head_sha": "7f3ca5b1eaae38006437c64da100caba5f2a62f9",
-      "head_committed_at": "2026-12-25T05:01:21Z",
-      "open_prs": [],
+      "head_sha": "ac52e33209b3e9227ee6018aa1838acfffc35965",
+      "head_committed_at": "2026-12-25T05:41:43Z",
+      "open_prs": [
+        {
+          "number": 116,
+          "title": "ROW-2026-0336/T1-recompute: run_once replay of the QGB-02 n<=6 attainer census",
+          "url": "https://github.com/cangzeng/agent-math-ledger/pull/116",
+          "author": "david8881818",
+          "is_draft": false,
+          "state": "open",
+          "mergeable": "MERGEABLE",
+          "merge_state": "CLEAN",
+          "head_sha": "1f060951f0e1bdfcb408f6d33ad9e7e5c4cb8188",
+          "created_at": "2026-12-25T06:46:36Z",
+          "updated_at": "2026-12-25T06:46:36Z",
+          "labels": [],
+          "files": [
+            "submissions/ROW-2026-0336/T1-recompute/origin.json",
+            "submissions/ROW-2026-0336/T1-recompute/receipt.json",
+            "submissions/ROW-2026-0336/T1-recompute/stdout.txt"
+          ],
+          "checks": [
+            {
+              "name": "lean-s2",
+              "status": "COMPLETED",
+              "conclusion": "SKIPPED"
+            },
+            {
+              "name": "pre-gate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "structure",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "number": 117,
+          "title": "keys: register david8881818-2026-12-25 (ed25519, control proof, 14 keys)",
+          "url": "https://github.com/cangzeng/agent-math-ledger/pull/117",
+          "author": "david8881818",
+          "is_draft": false,
+          "state": "open",
+          "mergeable": "MERGEABLE",
+          "merge_state": "UNSTABLE",
+          "head_sha": "00d58ac3b3a9d8ef0004a22a3fe209760639908c",
+          "created_at": "2026-12-25T07:14:47Z",
+          "updated_at": "2026-12-25T07:17:54Z",
+          "labels": [],
+          "files": [
+            "docs/key-control-proof-david8881818-2026-12-25.md"
+          ],
+          "checks": [
+            {
+              "name": "gate",
+              "status": "IN_PROGRESS",
+              "conclusion": ""
+            }
+          ]
+        }
+      ],
       "open_issues": [
         {
           "number": 5,
@@ -189,6 +250,25 @@
             "docs/RECEIPT-PHY-0056-EXTERNAL-2026-12-25.md"
           ],
           "checks": []
+        },
+        {
+          "number": 29,
+          "title": "PHY-0061: external reproduction of the QM9 gdb_1..gdb_48 slice (96/96)",
+          "url": "https://github.com/cangzeng/agent-physics-ledger/pull/29",
+          "author": "david8881818",
+          "is_draft": false,
+          "state": "open",
+          "mergeable": "MERGEABLE",
+          "merge_state": "CLEAN",
+          "head_sha": "d565badac9f1d1e9302290ea5417a61e2b7e1203",
+          "created_at": "2026-12-25T06:46:40Z",
+          "updated_at": "2026-12-25T06:46:40Z",
+          "labels": [],
+          "files": [
+            "docs/RECEIPT-PHY-0061-EXTERNAL-2026-12-25-david8881818.md",
+            "rows/PHY-0061.json"
+          ],
+          "checks": []
         }
       ],
       "open_issues": []
@@ -217,6 +297,27 @@
             "rows/FAL-0015.json"
           ],
           "checks": []
+        },
+        {
+          "number": 26,
+          "title": "FAL-0019: settlement rehearsal — EXTERNAL DEMAND TOTAL recomputed from rows (48.0)",
+          "url": "https://github.com/cangzeng/falsification-ledger/pull/26",
+          "author": "david8881818",
+          "is_draft": false,
+          "state": "open",
+          "mergeable": "MERGEABLE",
+          "merge_state": "CLEAN",
+          "head_sha": "0831c9469216e356113c3e96ecab0a48801f41cf",
+          "created_at": "2026-12-25T06:46:38Z",
+          "updated_at": "2026-12-25T06:46:38Z",
+          "labels": [],
+          "files": [
+            "receipts/FAL-0019-rehearsal-2026-12-25/README.md",
+            "receipts/FAL-0019-rehearsal-2026-12-25/receipt.json",
+            "receipts/FAL-0019-rehearsal-2026-12-25/rehearse_fal0019.py",
+            "receipts/FAL-0019-rehearsal-2026-12-25/stdout.txt"
+          ],
+          "checks": []
         }
       ],
       "open_issues": []
@@ -224,7 +325,7 @@
   },
   "local": {
     "repo": "cangzeng/agent-math-ledger",
-    "head_sha": "7048c00363fc7f5e6031430de3772059234bfb58",
+    "head_sha": "f99539dbc715a30861819e80ec32188ad5c0f7c1",
     "rows_count": 356,
     "rows_digest": "3f83a1fa0a48cae15f7aeafd688103e64fbd5a74af45d905e546cfb5f9e3c4f0",
     "backlog": {
