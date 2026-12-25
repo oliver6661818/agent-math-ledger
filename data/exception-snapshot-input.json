@@ -1,46 +1,14 @@
 {
   "schema": "aml-exception-snapshot-input/v1",
-  "captured_at": "2026-12-25T04:00:14Z",
+  "captured_at": "2026-12-25T05:05:02Z",
   "captured_by": "tools/exception_snapshot.py --fetch",
   "repos": {
     "math": {
       "repo": "cangzeng/agent-math-ledger",
       "default_branch": "main",
-      "head_sha": "db0cc8b0f2c6424cd514393906e656fdc278c7fa",
-      "head_committed_at": "2026-12-25T03:58:13Z",
-      "open_prs": [
-        {
-          "number": 83,
-          "title": "EXT-FC-0066 S1-only ARTIFACT_STATED + ROW-2026-0304 T0 method receipt",
-          "url": "https://github.com/cangzeng/agent-math-ledger/pull/83",
-          "author": "oliver6661818",
-          "is_draft": false,
-          "state": "open",
-          "mergeable": "CONFLICTING",
-          "merge_state": "DIRTY",
-          "head_sha": "ac804a4b3f4ec7e2ba650f66def2cf3042854bb1",
-          "created_at": "2026-12-25T01:23:36Z",
-          "updated_at": "2026-12-25T02:58:58Z",
-          "labels": [
-            "human-queue"
-          ],
-          "files": [
-            "data/exception-snapshot-input.json",
-            "data/exception-snapshot.json",
-            "docs/EXCEPTION-SNAPSHOT.md",
-            "submissions/EXT-FC-0066/Statement.lean",
-            "submissions/EXT-FC-0066/judge.json",
-            "submissions/EXT-FC-0066/lakefile.lean",
-            "submissions/EXT-FC-0066/lean-toolchain",
-            "submissions/EXT-FC-0066/origin.json",
-            "submissions/ROW-2026-0304/method-costas-t0-selftest/METHOD.md",
-            "submissions/ROW-2026-0304/method-costas-t0-selftest/judge.json",
-            "submissions/ROW-2026-0304/method-costas-t0-selftest/origin.json",
-            "tasks.json"
-          ],
-          "checks": []
-        }
-      ],
+      "head_sha": "7f3ca5b1eaae38006437c64da100caba5f2a62f9",
+      "head_committed_at": "2026-12-25T05:01:21Z",
+      "open_prs": [],
       "open_issues": [
         {
           "number": 5,
@@ -256,7 +224,7 @@
   },
   "local": {
     "repo": "cangzeng/agent-math-ledger",
-    "head_sha": "ac804a4b3f4ec7e2ba650f66def2cf3042854bb1",
+    "head_sha": "7048c00363fc7f5e6031430de3772059234bfb58",
     "rows_count": 356,
     "rows_digest": "3f83a1fa0a48cae15f7aeafd688103e64fbd5a74af45d905e546cfb5f9e3c4f0",
     "backlog": {

@@ -2,8 +2,8 @@
 
 > **Derived-only**：由 `tools/exception_snapshot.py` 从 `data/exception-snapshot-input.json` 生成，请勿手改；当前读数 = pinned 输入 + 生成器字节。
 >
-> as_of: `2026-12-25T04:00:14Z`
-> pinned input sha256: `f69ac0f314f3728c3f518cebcc73824403ae5da71b5f33afd531ed2349d21251`
+> as_of: `2026-12-25T05:05:02Z`
+> pinned input sha256: `e8704cbf51bb4abd01fdeb6c82e2775f3e9fe27f08ac2c21375e5bdef31e3398`
 > generator sha256: `cc4c27d8299f85cb03387fac5ad2ff0f10422f611d66a4498f0341b116dd3206`
 >
 > 本页只读快照，不是门禁，不改变任何行状态、credit、demand、reservation 或定价；离线可复算：`python tools/exception_snapshot.py --root . --check`。
@@ -12,13 +12,13 @@
 
 | 指标 | 数量 |
 |---|---|
-| 开放 PR 合计 | 5 |
+| 开放 PR 合计 | 4 |
 | R1 可合并外部收据 | 4 |
 | R2 检查/规则阻塞 | 0 |
 | R3 密钥登记类 | 0 |
 | R4 检查/合并状态待完成 | 0 |
 | R5 草稿 PR | 0 |
-| R6 合并冲突 | 1 |
+| R6 合并冲突 | 0 |
 | R7 合并保护阻塞 | 0 |
 | R8 分支落后 | 0 |
 | 开放 issue 合计 | 10 |
@@ -32,11 +32,10 @@
 | BACKLOG 冻结项 | 7（已过触发日 6 / 外部触发 1） |
 | OPEN-BOARD 引用漂移 | 4 / 4 |
 
-## 1. 当前开放 PR（5 件）
+## 1. 当前开放 PR（4 件）
 
 | 类 | 条目 | 实测状态 | 阻塞/待办 | 关闭动作 | 关闭代价 |
 |---|---|---|---|---|---|
-| R6 合并冲突 | math #83 `EXT-FC-0066 S1-only ARTIFACT_STATED + ROW-2026-0304 T0 method receipt` | open / CONFLICTING / DIRTY；无 check | 合并冲突（mergeable=CONFLICTING, merge_state=DIRTY） | 作者解冲突并更新分支 + 判词 | 1 次解冲突 + 1 次判词 |
 | R1 可合并外部收据 | physics #26 `PHY-0057/measure: external clean-clone reproduction receipt (hong9great)` | open / MERGEABLE / CLEAN；无 check | 等待 registrar 判词；不改行状态 | 判词 + 合并 | 1 次判词 + 1 次合并 |
 | R1 可合并外部收据 | physics #27 `PHY-0059/measure: external clean-clone reproduction receipt (hong9great)` | open / MERGEABLE / CLEAN；无 check | 等待 registrar 判词；不改行状态 | 判词 + 合并 | 1 次判词 + 1 次合并 |
 | R1 可合并外部收据 | physics #28 `PHY-0056/measure - external clean-clone reproduction receipt` | open / MERGEABLE / CLEAN；无 check | 等待 registrar 判词；不改行状态 | 判词 + 合并 | 1 次判词 + 1 次合并 |

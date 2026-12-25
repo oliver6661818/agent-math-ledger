@@ -1,23 +1,23 @@
 {
   "schema": "aml-exception-snapshot/v1",
   "derived_only": true,
-  "as_of": "2026-12-25T04:00:14Z",
+  "as_of": "2026-12-25T05:05:02Z",
   "inputs": {
     "pinned_input": "data/exception-snapshot-input.json",
-    "pinned_input_sha256": "f69ac0f314f3728c3f518cebcc73824403ae5da71b5f33afd531ed2349d21251",
+    "pinned_input_sha256": "e8704cbf51bb4abd01fdeb6c82e2775f3e9fe27f08ac2c21375e5bdef31e3398",
     "generator": "tools/exception_snapshot.py",
     "generator_sha256": "cc4c27d8299f85cb03387fac5ad2ff0f10422f611d66a4498f0341b116dd3206"
   },
   "note": "Derived from a pinned input snapshot; desktop report only, not a gate and not a state change.",
   "counts": {
-    "open_pr_total": 5,
+    "open_pr_total": 4,
     "open_pr_by_class": {
       "R1": 4,
       "R2": 0,
       "R3": 0,
       "R4": 0,
       "R5": 0,
-      "R6": 1,
+      "R6": 0,
       "R7": 0,
       "R8": 0
     },
@@ -41,44 +41,6 @@
     "open_board_drift": 4
   },
   "open_prs": [
-    {
-      "repo_key": "math",
-      "repo": "cangzeng/agent-math-ledger",
-      "number": 83,
-      "title": "EXT-FC-0066 S1-only ARTIFACT_STATED + ROW-2026-0304 T0 method receipt",
-      "url": "https://github.com/cangzeng/agent-math-ledger/pull/83",
-      "author": "oliver6661818",
-      "is_draft": false,
-      "mergeable": "CONFLICTING",
-      "merge_state": "DIRTY",
-      "head_sha": "ac804a4b3f4ec7e2ba650f66def2cf3042854bb1",
-      "labels": [
-        "human-queue"
-      ],
-      "files": [
-        "data/exception-snapshot-input.json",
-        "data/exception-snapshot.json",
-        "docs/EXCEPTION-SNAPSHOT.md",
-        "submissions/EXT-FC-0066/Statement.lean",
-        "submissions/EXT-FC-0066/judge.json",
-        "submissions/EXT-FC-0066/lakefile.lean",
-        "submissions/EXT-FC-0066/lean-toolchain",
-        "submissions/EXT-FC-0066/origin.json",
-        "submissions/ROW-2026-0304/method-costas-t0-selftest/METHOD.md",
-        "submissions/ROW-2026-0304/method-costas-t0-selftest/judge.json",
-        "submissions/ROW-2026-0304/method-costas-t0-selftest/origin.json",
-        "tasks.json"
-      ],
-      "checks": [],
-      "checks_text": "无 check",
-      "class_id": "R6",
-      "class_label": "合并冲突",
-      "blocker": "合并冲突（mergeable=CONFLICTING, merge_state=DIRTY）",
-      "action": "作者解冲突并更新分支 + 判词",
-      "cost": "1 次解冲突 + 1 次判词",
-      "failed_checks": [],
-      "pending_checks": []
-    },
     {
       "repo_key": "physics",
       "repo": "cangzeng/agent-physics-ledger",
