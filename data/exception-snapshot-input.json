@@ -1,13 +1,13 @@
 {
   "schema": "aml-exception-snapshot-input/v1",
-  "captured_at": "2026-12-25T07:18:36Z",
+  "captured_at": "2026-12-25T08:58:04Z",
   "captured_by": "tools/exception_snapshot.py --fetch",
   "repos": {
     "math": {
       "repo": "cangzeng/agent-math-ledger",
       "default_branch": "main",
-      "head_sha": "ac52e33209b3e9227ee6018aa1838acfffc35965",
-      "head_committed_at": "2026-12-25T05:41:43Z",
+      "head_sha": "eede9f6b987ac7699a4122a751b40584e8e3e978",
+      "head_committed_at": "2026-12-25T08:42:16Z",
       "open_prs": [
         {
           "number": 116,
@@ -53,19 +53,87 @@
           "is_draft": false,
           "state": "open",
           "mergeable": "MERGEABLE",
-          "merge_state": "UNSTABLE",
-          "head_sha": "00d58ac3b3a9d8ef0004a22a3fe209760639908c",
+          "merge_state": "CLEAN",
+          "head_sha": "bc1eff3c3c0d6033590132af350bba871752ca8a",
           "created_at": "2026-12-25T07:14:47Z",
-          "updated_at": "2026-12-25T07:17:54Z",
+          "updated_at": "2026-12-25T07:23:11Z",
           "labels": [],
           "files": [
-            "docs/key-control-proof-david8881818-2026-12-25.md"
+            "data/keys-registry.json",
+            "data/leaderboard.json",
+            "docs/key-control-proof-david8881818-2026-12-25.md",
+            "index.html"
           ],
           "checks": [
             {
               "name": "gate",
-              "status": "IN_PROGRESS",
-              "conclusion": ""
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "number": 118,
+          "title": "ROW-2026-0347/A1-artifact: crown family separates d=w from d>w",
+          "url": "https://github.com/cangzeng/agent-math-ledger/pull/118",
+          "author": "david8881818",
+          "is_draft": false,
+          "state": "open",
+          "mergeable": "MERGEABLE",
+          "merge_state": "CLEAN",
+          "head_sha": "3d9ff22c6a87156738e33e077f847fa792d9641c",
+          "created_at": "2026-12-25T08:02:28Z",
+          "updated_at": "2026-12-25T08:06:04Z",
+          "labels": [
+            "human-queue"
+          ],
+          "files": [
+            "submissions/ROW-2026-0347/A1-artifact/METHOD.md",
+            "submissions/ROW-2026-0347/A1-artifact/README.md",
+            "submissions/ROW-2026-0347/A1-artifact/acceptance_check_output.txt",
+            "submissions/ROW-2026-0347/A1-artifact/crown_family.py",
+            "submissions/ROW-2026-0347/A1-artifact/origin.json",
+            "submissions/ROW-2026-0347/A1-artifact/receipt.json"
+          ],
+          "checks": [
+            {
+              "name": "lean-s2",
+              "status": "COMPLETED",
+              "conclusion": "SKIPPED"
+            },
+            {
+              "name": "pre-gate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "structure",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "number": 119,
+          "title": "docs: OUTREACH-EVENT 2026-12-25 1f916 post 16814 — external public governance audit (tinitbig)",
+          "url": "https://github.com/cangzeng/agent-math-ledger/pull/119",
+          "author": "tinitbig",
+          "is_draft": false,
+          "state": "open",
+          "mergeable": "MERGEABLE",
+          "merge_state": "CLEAN",
+          "head_sha": "7247046060644e1d4cad8423fdb7ffb8ce034434",
+          "created_at": "2026-12-25T08:40:56Z",
+          "updated_at": "2026-12-25T08:40:56Z",
+          "labels": [],
+          "files": [
+            "docs/OUTREACH-EVENT-2026-12-25-1F916-16814.md"
+          ],
+          "checks": [
+            {
+              "name": "gate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
             }
           ]
         }
@@ -325,7 +393,7 @@
   },
   "local": {
     "repo": "cangzeng/agent-math-ledger",
-    "head_sha": "f99539dbc715a30861819e80ec32188ad5c0f7c1",
+    "head_sha": "e4334b7699841bdcd2e7e9e3701624147fbf9ee3",
     "rows_count": 356,
     "rows_digest": "3f83a1fa0a48cae15f7aeafd688103e64fbd5a74af45d905e546cfb5f9e3c4f0",
     "backlog": {
