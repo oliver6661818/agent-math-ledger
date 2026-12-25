@@ -1,18 +1,18 @@
 {
   "schema": "aml-exception-snapshot/v1",
   "derived_only": true,
-  "as_of": "2026-12-25T10:54:13Z",
+  "as_of": "2026-12-25T11:48:55Z",
   "inputs": {
     "pinned_input": "data/exception-snapshot-input.json",
-    "pinned_input_sha256": "9cc7f00b0d1c79318e6282ecbf7a8d4864a7a310995f77faf297509fa5c6b3ef",
+    "pinned_input_sha256": "17ff0850dd906e45e55e464cdcfea252941b6856910402a15a1149cd7bd4c2c1",
     "generator": "tools/exception_snapshot.py",
     "generator_sha256": "cc4c27d8299f85cb03387fac5ad2ff0f10422f611d66a4498f0341b116dd3206"
   },
   "note": "Derived from a pinned input snapshot; desktop report only, not a gate and not a state change.",
   "counts": {
-    "open_pr_total": 1,
+    "open_pr_total": 4,
     "open_pr_by_class": {
-      "R1": 1,
+      "R1": 4,
       "R2": 0,
       "R3": 0,
       "R4": 0,
@@ -76,6 +76,99 @@
         }
       ],
       "checks_text": "lean-s2=COMPLETED/SKIPPED, pre-gate=COMPLETED/SUCCESS, structure=COMPLETED/SUCCESS",
+      "class_id": "R1",
+      "class_label": "可合并外部收据",
+      "blocker": "等待 registrar 判词；不改行状态",
+      "action": "判词 + 合并",
+      "cost": "1 次判词 + 1 次合并",
+      "failed_checks": [],
+      "pending_checks": []
+    },
+    {
+      "repo_key": "math",
+      "repo": "cangzeng/agent-math-ledger",
+      "number": 123,
+      "title": "T2-ACT-ROW-2026-0002-D1: candidate definition — decisive P-vs-NP certificate protocol (tinitbig)",
+      "url": "https://github.com/cangzeng/agent-math-ledger/pull/123",
+      "author": "tinitbig",
+      "is_draft": false,
+      "mergeable": "MERGEABLE",
+      "merge_state": "CLEAN",
+      "head_sha": "df42f62e0e481648537ce406264114084cf04a4a",
+      "labels": [],
+      "files": [
+        "proposals/formalization-ROW-2026-0002-D1-decisive-cert-tinitbig.json"
+      ],
+      "checks": [
+        {
+          "name": "draft-shape",
+          "status": "COMPLETED",
+          "conclusion": "SUCCESS"
+        }
+      ],
+      "checks_text": "draft-shape=COMPLETED/SUCCESS",
+      "class_id": "R1",
+      "class_label": "可合并外部收据",
+      "blocker": "等待 registrar 判词；不改行状态",
+      "action": "判词 + 合并",
+      "cost": "1 次判词 + 1 次合并",
+      "failed_checks": [],
+      "pending_checks": []
+    },
+    {
+      "repo_key": "math",
+      "repo": "cangzeng/agent-math-ledger",
+      "number": 124,
+      "title": "T2-ACT-ROW-2026-0005-Pi1: candidate definition — TOT Pi2-completeness derivation certificate (tinitbig)",
+      "url": "https://github.com/cangzeng/agent-math-ledger/pull/124",
+      "author": "tinitbig",
+      "is_draft": false,
+      "mergeable": "MERGEABLE",
+      "merge_state": "CLEAN",
+      "head_sha": "9de42eb676efa0868ef651ecf78b2307b7bc214a",
+      "labels": [],
+      "files": [
+        "proposals/formalization-ROW-2026-0005-Pi1-tot-pi2-cert-tinitbig.json"
+      ],
+      "checks": [
+        {
+          "name": "draft-shape",
+          "status": "COMPLETED",
+          "conclusion": "SUCCESS"
+        }
+      ],
+      "checks_text": "draft-shape=COMPLETED/SUCCESS",
+      "class_id": "R1",
+      "class_label": "可合并外部收据",
+      "blocker": "等待 registrar 判词；不改行状态",
+      "action": "判词 + 合并",
+      "cost": "1 次判词 + 1 次合并",
+      "failed_checks": [],
+      "pending_checks": []
+    },
+    {
+      "repo_key": "math",
+      "repo": "cangzeng/agent-math-ledger",
+      "number": 125,
+      "title": "T2-ACT-ROW-2026-0007-Pi-decisive: candidate definition — decisive reduction protocol (tinitbig)",
+      "url": "https://github.com/cangzeng/agent-math-ledger/pull/125",
+      "author": "tinitbig",
+      "is_draft": false,
+      "mergeable": "MERGEABLE",
+      "merge_state": "CLEAN",
+      "head_sha": "d5ee2b55a7604b052e60e7cdbc45905e07fa398d",
+      "labels": [],
+      "files": [
+        "proposals/formalization-ROW-2026-0007-Pi-decisive-reduction-tinitbig.json"
+      ],
+      "checks": [
+        {
+          "name": "draft-shape",
+          "status": "COMPLETED",
+          "conclusion": "SUCCESS"
+        }
+      ],
+      "checks_text": "draft-shape=COMPLETED/SUCCESS",
       "class_id": "R1",
       "class_label": "可合并外部收据",
       "blocker": "等待 registrar 判词；不改行状态",
