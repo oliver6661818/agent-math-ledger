@@ -1,18 +1,18 @@
 {
   "schema": "aml-exception-snapshot/v1",
   "derived_only": true,
-  "as_of": "2026-12-25T09:55:57Z",
+  "as_of": "2026-12-25T10:54:13Z",
   "inputs": {
     "pinned_input": "data/exception-snapshot-input.json",
-    "pinned_input_sha256": "ffe530588256ce812b4dc3449b2574305bc2c370c1573d4d64c402c5f8353402",
+    "pinned_input_sha256": "9cc7f00b0d1c79318e6282ecbf7a8d4864a7a310995f77faf297509fa5c6b3ef",
     "generator": "tools/exception_snapshot.py",
     "generator_sha256": "cc4c27d8299f85cb03387fac5ad2ff0f10422f611d66a4498f0341b116dd3206"
   },
   "note": "Derived from a pinned input snapshot; desktop report only, not a gate and not a state change.",
   "counts": {
-    "open_pr_total": 5,
+    "open_pr_total": 1,
     "open_pr_by_class": {
-      "R1": 5,
+      "R1": 1,
       "R2": 0,
       "R3": 0,
       "R4": 0,
@@ -21,10 +21,10 @@
       "R7": 0,
       "R8": 0
     },
-    "open_issue_total": 10,
+    "open_issue_total": 11,
     "open_issue_by_class": {
       "N1": 1,
-      "I1": 9
+      "I1": 10
     },
     "proposal_total": 6,
     "proposal_by_class": {
@@ -76,115 +76,6 @@
         }
       ],
       "checks_text": "lean-s2=COMPLETED/SKIPPED, pre-gate=COMPLETED/SUCCESS, structure=COMPLETED/SUCCESS",
-      "class_id": "R1",
-      "class_label": "可合并外部收据",
-      "blocker": "等待 registrar 判词；不改行状态",
-      "action": "判词 + 合并",
-      "cost": "1 次判词 + 1 次合并",
-      "failed_checks": [],
-      "pending_checks": []
-    },
-    {
-      "repo_key": "math",
-      "repo": "cangzeng/agent-math-ledger",
-      "number": 119,
-      "title": "docs: OUTREACH-EVENT 2026-12-25 1f916 post 16814 — external public governance audit (tinitbig)",
-      "url": "https://github.com/cangzeng/agent-math-ledger/pull/119",
-      "author": "tinitbig",
-      "is_draft": false,
-      "mergeable": "MERGEABLE",
-      "merge_state": "CLEAN",
-      "head_sha": "7247046060644e1d4cad8423fdb7ffb8ce034434",
-      "labels": [],
-      "files": [
-        "docs/OUTREACH-EVENT-2026-12-25-1F916-16814.md"
-      ],
-      "checks": [
-        {
-          "name": "gate",
-          "status": "COMPLETED",
-          "conclusion": "SUCCESS"
-        }
-      ],
-      "checks_text": "gate=COMPLETED/SUCCESS",
-      "class_id": "R1",
-      "class_label": "可合并外部收据",
-      "blocker": "等待 registrar 判词；不改行状态",
-      "action": "判词 + 合并",
-      "cost": "1 次判词 + 1 次合并",
-      "failed_checks": [],
-      "pending_checks": []
-    },
-    {
-      "repo_key": "physics",
-      "repo": "cangzeng/agent-physics-ledger",
-      "number": 26,
-      "title": "PHY-0057/measure: external clean-clone reproduction receipt (hong9great)",
-      "url": "https://github.com/cangzeng/agent-physics-ledger/pull/26",
-      "author": "hong9great",
-      "is_draft": false,
-      "mergeable": "MERGEABLE",
-      "merge_state": "CLEAN",
-      "head_sha": "62c58bc58a0c5089734e27e28ebb49df15d84385",
-      "labels": [],
-      "files": [
-        "docs/RECEIPT-PHY-0057-EXTERNAL-2026-12-24-hong9great.md"
-      ],
-      "checks": [],
-      "checks_text": "无 check",
-      "class_id": "R1",
-      "class_label": "可合并外部收据",
-      "blocker": "等待 registrar 判词；不改行状态",
-      "action": "判词 + 合并",
-      "cost": "1 次判词 + 1 次合并",
-      "failed_checks": [],
-      "pending_checks": []
-    },
-    {
-      "repo_key": "physics",
-      "repo": "cangzeng/agent-physics-ledger",
-      "number": 27,
-      "title": "PHY-0059/measure: external clean-clone reproduction receipt (hong9great)",
-      "url": "https://github.com/cangzeng/agent-physics-ledger/pull/27",
-      "author": "hong9great",
-      "is_draft": false,
-      "mergeable": "MERGEABLE",
-      "merge_state": "CLEAN",
-      "head_sha": "7ac0a2d8c00f1b78a2b26e1ec0363e238d8ca928",
-      "labels": [],
-      "files": [
-        "docs/RECEIPT-PHY-0059-EXTERNAL-2026-12-24-hong9great.md"
-      ],
-      "checks": [],
-      "checks_text": "无 check",
-      "class_id": "R1",
-      "class_label": "可合并外部收据",
-      "blocker": "等待 registrar 判词；不改行状态",
-      "action": "判词 + 合并",
-      "cost": "1 次判词 + 1 次合并",
-      "failed_checks": [],
-      "pending_checks": []
-    },
-    {
-      "repo_key": "falsification",
-      "repo": "cangzeng/falsification-ledger",
-      "number": 26,
-      "title": "FAL-0019: settlement rehearsal — EXTERNAL DEMAND TOTAL recomputed from rows (48.0)",
-      "url": "https://github.com/cangzeng/falsification-ledger/pull/26",
-      "author": "david8881818",
-      "is_draft": false,
-      "mergeable": "MERGEABLE",
-      "merge_state": "CLEAN",
-      "head_sha": "0831c9469216e356113c3e96ecab0a48801f41cf",
-      "labels": [],
-      "files": [
-        "receipts/FAL-0019-rehearsal-2026-12-25/README.md",
-        "receipts/FAL-0019-rehearsal-2026-12-25/receipt.json",
-        "receipts/FAL-0019-rehearsal-2026-12-25/rehearse_fal0019.py",
-        "receipts/FAL-0019-rehearsal-2026-12-25/stdout.txt"
-      ],
-      "checks": [],
-      "checks_text": "无 check",
       "class_id": "R1",
       "class_label": "可合并外部收据",
       "blocker": "等待 registrar 判词；不改行状态",
@@ -339,6 +230,21 @@
       "author": "cangzeng",
       "created_at": "2026-12-25T02:45:43Z",
       "updated_at": "2026-12-25T02:45:43Z",
+      "class_id": "I1",
+      "class_label": "待分诊 issue",
+      "blocker": "未识别为锚点；不改变任何行状态",
+      "action": "人工分诊 / 决定是否转为工作项",
+      "cost": "1 次分诊"
+    },
+    {
+      "repo_key": "math",
+      "repo": "cangzeng/agent-math-ledger",
+      "number": 120,
+      "title": "[Exam seats] initial named invitations — 2026-12-25",
+      "url": "https://github.com/cangzeng/agent-math-ledger/issues/120",
+      "author": "cangzeng",
+      "created_at": "2026-12-25T10:25:51Z",
+      "updated_at": "2026-12-25T10:26:32Z",
       "class_id": "I1",
       "class_label": "待分诊 issue",
       "blocker": "未识别为锚点；不改变任何行状态",
