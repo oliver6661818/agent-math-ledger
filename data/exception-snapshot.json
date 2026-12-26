@@ -1,20 +1,20 @@
 {
   "schema": "aml-exception-snapshot/v1",
   "derived_only": true,
-  "as_of": "2026-12-26T03:55:21Z",
+  "as_of": "2026-12-26T07:07:56Z",
   "inputs": {
     "pinned_input": "data/exception-snapshot-input.json",
-    "pinned_input_sha256": "9ad556b98a98b09037d16e9cb8f715dba4065fa60bde3a1e9f4b5aa2120505b6",
+    "pinned_input_sha256": "c0483f75f50e21a3b868a295f6891aec2d500a52d201471c2ae0c5f07dedf964",
     "generator": "tools/exception_snapshot.py",
     "generator_sha256": "cc4c27d8299f85cb03387fac5ad2ff0f10422f611d66a4498f0341b116dd3206"
   },
   "note": "Derived from a pinned input snapshot; desktop report only, not a gate and not a state change.",
   "counts": {
-    "open_pr_total": 4,
+    "open_pr_total": 5,
     "open_pr_by_class": {
-      "R1": 3,
+      "R1": 5,
       "R2": 0,
-      "R3": 1,
+      "R3": 0,
       "R4": 0,
       "R5": 0,
       "R6": 0,
@@ -118,45 +118,26 @@
     {
       "repo_key": "math",
       "repo": "cangzeng/agent-math-ledger",
-      "number": 130,
-      "title": "T2-ACT-ROW-2026-0001-O5: pinned formal statement of the Riemann Hypothesis",
-      "url": "https://github.com/cangzeng/agent-math-ledger/pull/130",
-      "author": "david8881818",
+      "number": 134,
+      "title": "T2-ACT-ROW-2026-0010-L2-excl-unbounded: exclusion-receipt contract for weakened variants (hong9great)",
+      "url": "https://github.com/cangzeng/agent-math-ledger/pull/134",
+      "author": "hong9great",
       "is_draft": false,
       "mergeable": "MERGEABLE",
       "merge_state": "CLEAN",
-      "head_sha": "a7fa5c6499ddfb124134c7e57dcbaef8c7f790ff",
+      "head_sha": "6a9fe8d4e70b59803ddcfae22e3a6eaffea8678f",
       "labels": [],
       "files": [
-        "submissions/t2/ROW-2026-0001/O5/METHOD.md",
-        "submissions/t2/ROW-2026-0001/O5/RiemannHypothesis.lean.txt",
-        "submissions/t2/ROW-2026-0001/O5/judge.json",
-        "submissions/t2/ROW-2026-0001/O5/manifest.json",
-        "submissions/t2/ROW-2026-0001/O5/origin.json"
+        "proposals/formalization-ROW-2026-0010-L2-excl-unbounded-hong9great.json"
       ],
       "checks": [
         {
           "name": "draft-shape",
           "status": "COMPLETED",
           "conclusion": "SUCCESS"
-        },
-        {
-          "name": "lean-s2",
-          "status": "COMPLETED",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "pre-gate",
-          "status": "COMPLETED",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "structure",
-          "status": "COMPLETED",
-          "conclusion": "SUCCESS"
         }
       ],
-      "checks_text": "draft-shape=COMPLETED/SUCCESS, lean-s2=COMPLETED/SKIPPED, pre-gate=COMPLETED/SUCCESS, structure=COMPLETED/SUCCESS",
+      "checks_text": "draft-shape=COMPLETED/SUCCESS",
       "class_id": "R1",
       "class_label": "可合并外部收据",
       "blocker": "等待 registrar 判词；不改行状态",
@@ -168,36 +149,62 @@
     {
       "repo_key": "math",
       "repo": "cangzeng/agent-math-ledger",
-      "number": 133,
-      "title": "keys: register david8881818-2026-12-26 (ed25519, control proof, 15 keys)",
-      "url": "https://github.com/cangzeng/agent-math-ledger/pull/133",
-      "author": "david8881818",
+      "number": 135,
+      "title": "T2-ACT-ROW-2026-0015-L2-excl-rigidity: failure-map contract for premise weakening (hong9great)",
+      "url": "https://github.com/cangzeng/agent-math-ledger/pull/135",
+      "author": "hong9great",
       "is_draft": false,
-      "mergeable": "CONFLICTING",
-      "merge_state": "DIRTY",
-      "head_sha": "16772136632cc9bd9da49b96445516b6252d36b1",
+      "mergeable": "MERGEABLE",
+      "merge_state": "CLEAN",
+      "head_sha": "e996c56b1a941fb8173ddd8ef3f7200d395e3755",
       "labels": [],
       "files": [
-        "data/keys-registry.json",
-        "data/leaderboard.json",
-        "data/onboarding-metrics.json",
-        "data/published-readings.json",
-        "docs/key-control-proof-david8881818-2026-12-26.md",
-        "index.html"
+        "proposals/formalization-ROW-2026-0015-L2-excl-rigidity-hong9great.json"
       ],
       "checks": [
         {
-          "name": "gate",
+          "name": "draft-shape",
           "status": "COMPLETED",
           "conclusion": "SUCCESS"
         }
       ],
-      "checks_text": "gate=COMPLETED/SUCCESS",
-      "class_id": "R3",
-      "class_label": "密钥登记类",
-      "blocker": "外部验签后补登记 key；登记本身不是许可",
-      "action": "站外验签 + 1 次登记",
-      "cost": "1 次验签 + 1 次登记",
+      "checks_text": "draft-shape=COMPLETED/SUCCESS",
+      "class_id": "R1",
+      "class_label": "可合并外部收据",
+      "blocker": "等待 registrar 判词；不改行状态",
+      "action": "判词 + 合并",
+      "cost": "1 次判词 + 1 次合并",
+      "failed_checks": [],
+      "pending_checks": []
+    },
+    {
+      "repo_key": "math",
+      "repo": "cangzeng/agent-math-ledger",
+      "number": 136,
+      "title": "T2-ACT-ROW-2026-0203-T1-classify: dichotomous classification contract C1/C2/OB (hong9great)",
+      "url": "https://github.com/cangzeng/agent-math-ledger/pull/136",
+      "author": "hong9great",
+      "is_draft": false,
+      "mergeable": "MERGEABLE",
+      "merge_state": "CLEAN",
+      "head_sha": "8ff55f1838a22767a553efeea1f62e254096a9b3",
+      "labels": [],
+      "files": [
+        "proposals/formalization-ROW-2026-0203-T1-classify-hong9great.json"
+      ],
+      "checks": [
+        {
+          "name": "draft-shape",
+          "status": "COMPLETED",
+          "conclusion": "SUCCESS"
+        }
+      ],
+      "checks_text": "draft-shape=COMPLETED/SUCCESS",
+      "class_id": "R1",
+      "class_label": "可合并外部收据",
+      "blocker": "等待 registrar 判词；不改行状态",
+      "action": "判词 + 合并",
+      "cost": "1 次判词 + 1 次合并",
       "failed_checks": [],
       "pending_checks": []
     }
