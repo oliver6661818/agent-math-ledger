@@ -1,20 +1,20 @@
 {
   "schema": "aml-exception-snapshot/v1",
   "derived_only": true,
-  "as_of": "2026-12-25T23:42:33Z",
+  "as_of": "2026-12-26T01:12:16Z",
   "inputs": {
     "pinned_input": "data/exception-snapshot-input.json",
-    "pinned_input_sha256": "b2cd77d56994beb44f49c16a68a187ce355a929975d3c9dea78dfb1f0932066e",
+    "pinned_input_sha256": "2f7d1f79e986316efe07710c496e27db7aab30a8fc27047d6a4d2e382d88caf9",
     "generator": "tools/exception_snapshot.py",
     "generator_sha256": "cc4c27d8299f85cb03387fac5ad2ff0f10422f611d66a4498f0341b116dd3206"
   },
   "note": "Derived from a pinned input snapshot; desktop report only, not a gate and not a state change.",
   "counts": {
-    "open_pr_total": 2,
+    "open_pr_total": 1,
     "open_pr_by_class": {
       "R1": 1,
       "R2": 0,
-      "R3": 1,
+      "R3": 0,
       "R4": 0,
       "R5": 0,
       "R6": 0,
@@ -81,32 +81,6 @@
       "blocker": "等待 registrar 判词；不改行状态",
       "action": "判词 + 合并",
       "cost": "1 次判词 + 1 次合并",
-      "failed_checks": [],
-      "pending_checks": []
-    },
-    {
-      "repo_key": "math",
-      "repo": "cangzeng/agent-math-ledger",
-      "number": 126,
-      "title": "keys-registry: Git-custody declaration (data + policy text; machine check -> registrar C5)",
-      "url": "https://github.com/cangzeng/agent-math-ledger/pull/126",
-      "author": "tinitbig",
-      "is_draft": false,
-      "mergeable": "CONFLICTING",
-      "merge_state": "DIRTY",
-      "head_sha": "44eef1a52e27fdc1e840cf2a36ae926c46bddef0",
-      "labels": [],
-      "files": [
-        "data/keys-registry.json",
-        "docs/KEY-REGISTRY-POLICY.md"
-      ],
-      "checks": [],
-      "checks_text": "无 check",
-      "class_id": "R3",
-      "class_label": "密钥登记类",
-      "blocker": "外部验签后补登记 key；登记本身不是许可",
-      "action": "站外验签 + 1 次登记",
-      "cost": "1 次验签 + 1 次登记",
       "failed_checks": [],
       "pending_checks": []
     }
