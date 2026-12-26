@@ -1,6 +1,6 @@
 {
   "schema": "aml-exception-snapshot-input/v1",
-  "captured_at": "2026-12-26T08:00:28Z",
+  "captured_at": "2026-12-26T08:52:28Z",
   "captured_by": "tools/exception_snapshot.py --fetch",
   "repos": {
     "math": {
@@ -18,9 +18,9 @@
           "state": "open",
           "mergeable": "MERGEABLE",
           "merge_state": "CLEAN",
-          "head_sha": "4b394bedbb4d6cc31367ca853cb97dce4a2dba0e",
+          "head_sha": "0222329aa346f27277315ce6b9a1632ed42dcf39",
           "created_at": "2026-12-25T06:46:36Z",
-          "updated_at": "2026-12-26T07:52:48Z",
+          "updated_at": "2026-12-26T08:28:01Z",
           "labels": [],
           "files": [
             "submissions/ROW-2026-0336/T1-recompute/origin.json",
@@ -34,22 +34,7 @@
               "conclusion": "SKIPPED"
             },
             {
-              "name": "lean-s2",
-              "status": "COMPLETED",
-              "conclusion": "SKIPPED"
-            },
-            {
               "name": "pre-gate",
-              "status": "COMPLETED",
-              "conclusion": "SUCCESS"
-            },
-            {
-              "name": "pre-gate",
-              "status": "COMPLETED",
-              "conclusion": "SUCCESS"
-            },
-            {
-              "name": "structure",
               "status": "COMPLETED",
               "conclusion": "SUCCESS"
             },
@@ -235,7 +220,7 @@
   },
   "local": {
     "repo": "cangzeng/agent-math-ledger",
-    "head_sha": "102d931b20489d22d9f15303461ecd1454fe0f9c",
+    "head_sha": "97188b51ddf6478598159f3e2424d472b04d8596",
     "rows_count": 356,
     "rows_digest": "3f83a1fa0a48cae15f7aeafd688103e64fbd5a74af45d905e546cfb5f9e3c4f0",
     "backlog": {

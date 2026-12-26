@@ -2,8 +2,8 @@
 
 > **Derived-only**：由 `tools/exception_snapshot.py` 从 `data/exception-snapshot-input.json` 生成，请勿手改；当前读数 = pinned 输入 + 生成器字节。
 >
-> as_of: `2026-12-26T08:00:28Z`
-> pinned input sha256: `680129ad5f44381dbf375a01ba088bd686a194b3883fdbfccd807bf812267536`
+> as_of: `2026-12-26T08:52:28Z`
+> pinned input sha256: `5eb907073cc0f19bbf2789893f172f3e3cc21702e871905129f0193992668b8a`
 > generator sha256: `cc4c27d8299f85cb03387fac5ad2ff0f10422f611d66a4498f0341b116dd3206`
 >
 > 本页只读快照，不是门禁，不改变任何行状态、credit、demand、reservation 或定价；离线可复算：`python tools/exception_snapshot.py --root . --check`。
@@ -36,7 +36,7 @@
 
 | 类 | 条目 | 实测状态 | 阻塞/待办 | 关闭动作 | 关闭代价 |
 |---|---|---|---|---|---|
-| R1 可合并外部收据 | math #116 `ROW-2026-0336/T1-recompute: run_once replay of the QGB-02 n<=6 attainer census` | open / MERGEABLE / CLEAN；lean-s2=COMPLETED/SKIPPED, lean-s2=COMPLETED/SKIPPED, pre-gate=COMPLETED/SUCCESS, pre-gate=COMPLETED/SUCCESS, structure=COMPLETED/SUCCESS, structure=COMPLETED/SUCCESS | 等待 registrar 判词；不改行状态 | 判词 + 合并 | 1 次判词 + 1 次合并 |
+| R1 可合并外部收据 | math #116 `ROW-2026-0336/T1-recompute: run_once replay of the QGB-02 n<=6 attainer census` | open / MERGEABLE / CLEAN；lean-s2=COMPLETED/SKIPPED, pre-gate=COMPLETED/SUCCESS, structure=COMPLETED/SUCCESS | 等待 registrar 判词；不改行状态 | 判词 + 合并 | 1 次判词 + 1 次合并 |
 | R1 可合并外部收据 | math #129 `T2-ACT-ROW-2026-0002-D2: competing candidate definition (multicase env-binding) DRAFT_VALID` | open / MERGEABLE / CLEAN；draft-shape=COMPLETED/SUCCESS | 等待 registrar 判词；不改行状态 | 判词 + 合并 | 1 次判词 + 1 次合并 |
 
 ## 2. 开放 issue（11 件）
