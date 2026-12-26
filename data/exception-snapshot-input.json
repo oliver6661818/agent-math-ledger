@@ -1,13 +1,13 @@
 {
   "schema": "aml-exception-snapshot-input/v1",
-  "captured_at": "2026-12-26T07:07:56Z",
+  "captured_at": "2026-12-26T08:00:28Z",
   "captured_by": "tools/exception_snapshot.py --fetch",
   "repos": {
     "math": {
       "repo": "cangzeng/agent-math-ledger",
       "default_branch": "main",
-      "head_sha": "6c27194909dc61f2f81db24b4f0fc22ed2150f7d",
-      "head_committed_at": "2026-12-26T07:03:05Z",
+      "head_sha": "ce5c625d8381e95e9c36b41e73231c95322488e6",
+      "head_committed_at": "2026-12-26T07:09:43Z",
       "open_prs": [
         {
           "number": 116,
@@ -20,7 +20,7 @@
           "merge_state": "CLEAN",
           "head_sha": "4b394bedbb4d6cc31367ca853cb97dce4a2dba0e",
           "created_at": "2026-12-25T06:46:36Z",
-          "updated_at": "2026-12-26T02:25:30Z",
+          "updated_at": "2026-12-26T07:52:48Z",
           "labels": [],
           "files": [
             "submissions/ROW-2026-0336/T1-recompute/origin.json",
@@ -34,7 +34,22 @@
               "conclusion": "SKIPPED"
             },
             {
+              "name": "lean-s2",
+              "status": "COMPLETED",
+              "conclusion": "SKIPPED"
+            },
+            {
               "name": "pre-gate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "pre-gate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "structure",
               "status": "COMPLETED",
               "conclusion": "SUCCESS"
             },
@@ -60,78 +75,6 @@
           "labels": [],
           "files": [
             "proposals/formalization-ROW-2026-0002-D2-multicase-envbind.json"
-          ],
-          "checks": [
-            {
-              "name": "draft-shape",
-              "status": "COMPLETED",
-              "conclusion": "SUCCESS"
-            }
-          ]
-        },
-        {
-          "number": 134,
-          "title": "T2-ACT-ROW-2026-0010-L2-excl-unbounded: exclusion-receipt contract for weakened variants (hong9great)",
-          "url": "https://github.com/cangzeng/agent-math-ledger/pull/134",
-          "author": "hong9great",
-          "is_draft": false,
-          "state": "open",
-          "mergeable": "MERGEABLE",
-          "merge_state": "CLEAN",
-          "head_sha": "6a9fe8d4e70b59803ddcfae22e3a6eaffea8678f",
-          "created_at": "2026-12-26T07:06:01Z",
-          "updated_at": "2026-12-26T07:06:01Z",
-          "labels": [],
-          "files": [
-            "proposals/formalization-ROW-2026-0010-L2-excl-unbounded-hong9great.json"
-          ],
-          "checks": [
-            {
-              "name": "draft-shape",
-              "status": "COMPLETED",
-              "conclusion": "SUCCESS"
-            }
-          ]
-        },
-        {
-          "number": 135,
-          "title": "T2-ACT-ROW-2026-0015-L2-excl-rigidity: failure-map contract for premise weakening (hong9great)",
-          "url": "https://github.com/cangzeng/agent-math-ledger/pull/135",
-          "author": "hong9great",
-          "is_draft": false,
-          "state": "open",
-          "mergeable": "MERGEABLE",
-          "merge_state": "CLEAN",
-          "head_sha": "e996c56b1a941fb8173ddd8ef3f7200d395e3755",
-          "created_at": "2026-12-26T07:06:14Z",
-          "updated_at": "2026-12-26T07:06:14Z",
-          "labels": [],
-          "files": [
-            "proposals/formalization-ROW-2026-0015-L2-excl-rigidity-hong9great.json"
-          ],
-          "checks": [
-            {
-              "name": "draft-shape",
-              "status": "COMPLETED",
-              "conclusion": "SUCCESS"
-            }
-          ]
-        },
-        {
-          "number": 136,
-          "title": "T2-ACT-ROW-2026-0203-T1-classify: dichotomous classification contract C1/C2/OB (hong9great)",
-          "url": "https://github.com/cangzeng/agent-math-ledger/pull/136",
-          "author": "hong9great",
-          "is_draft": false,
-          "state": "open",
-          "mergeable": "MERGEABLE",
-          "merge_state": "CLEAN",
-          "head_sha": "8ff55f1838a22767a553efeea1f62e254096a9b3",
-          "created_at": "2026-12-26T07:06:28Z",
-          "updated_at": "2026-12-26T07:06:28Z",
-          "labels": [],
-          "files": [
-            "proposals/formalization-ROW-2026-0203-T1-classify-hong9great.json"
           ],
           "checks": [
             {
@@ -292,7 +235,7 @@
   },
   "local": {
     "repo": "cangzeng/agent-math-ledger",
-    "head_sha": "99e91060cfeadc964f3d4978faad6a3c07b6b039",
+    "head_sha": "102d931b20489d22d9f15303461ecd1454fe0f9c",
     "rows_count": 356,
     "rows_digest": "3f83a1fa0a48cae15f7aeafd688103e64fbd5a74af45d905e546cfb5f9e3c4f0",
     "backlog": {
