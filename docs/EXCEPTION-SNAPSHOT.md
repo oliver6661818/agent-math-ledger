@@ -2,8 +2,8 @@
 
 > **Derived-only**：由 `tools/exception_snapshot.py` 从 `data/exception-snapshot-input.json` 生成，请勿手改；当前读数 = pinned 输入 + 生成器字节。
 >
-> as_of: `2026-12-26T09:47:35Z`
-> pinned input sha256: `9403d5682444f09be07319c53e3af1730fbdaed9b4cc8cee7bfb9f0ca9344012`
+> as_of: `2026-12-26T12:57:52Z`
+> pinned input sha256: `e9e491266a32f41ecd55467f29f42a984daf86b69a4273d169e286813bccf73c`
 > generator sha256: `cc4c27d8299f85cb03387fac5ad2ff0f10422f611d66a4498f0341b116dd3206`
 >
 > 本页只读快照，不是门禁，不改变任何行状态、credit、demand、reservation 或定价；离线可复算：`python tools/exception_snapshot.py --root . --check`。
@@ -12,8 +12,8 @@
 
 | 指标 | 数量 |
 |---|---|
-| 开放 PR 合计 | 1 |
-| R1 可合并外部收据 | 1 |
+| 开放 PR 合计 | 2 |
+| R1 可合并外部收据 | 2 |
 | R2 检查/规则阻塞 | 0 |
 | R3 密钥登记类 | 0 |
 | R4 检查/合并状态待完成 | 0 |
@@ -32,11 +32,12 @@
 | BACKLOG 冻结项 | 7（已过触发日 6 / 外部触发 1） |
 | OPEN-BOARD 引用漂移 | 4 / 4 |
 
-## 1. 当前开放 PR（1 件）
+## 1. 当前开放 PR（2 件）
 
 | 类 | 条目 | 实测状态 | 阻塞/待办 | 关闭动作 | 关闭代价 |
 |---|---|---|---|---|---|
 | R1 可合并外部收据 | math #129 `T2-ACT-ROW-2026-0002-D2: competing candidate definition (multicase env-binding) DRAFT_VALID` | open / MERGEABLE / CLEAN；draft-shape=COMPLETED/SUCCESS | 等待 registrar 判词；不改行状态 | 判词 + 合并 | 1 次判词 + 1 次合并 |
+| R1 可合并外部收据 | math #143 `canons: canon-lf-v1 equivalence vectors and property gate` | open / MERGEABLE / CLEAN；gate=COMPLETED/SUCCESS | 等待 registrar 判词；不改行状态 | 判词 + 合并 | 1 次判词 + 1 次合并 |
 
 ## 2. 开放 issue（11 件）
 
