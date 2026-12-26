@@ -1,6 +1,6 @@
 {
   "schema": "aml-exception-snapshot-input/v1",
-  "captured_at": "2026-12-26T01:12:16Z",
+  "captured_at": "2026-12-26T02:04:01Z",
   "captured_by": "tools/exception_snapshot.py --fetch",
   "repos": {
     "math": {
@@ -40,6 +40,35 @@
             },
             {
               "name": "structure",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "number": 129,
+          "title": "T2-ACT-ROW-2026-0002-D2: competing candidate definition (multicase env-binding) DRAFT_VALID",
+          "url": "https://github.com/cangzeng/agent-math-ledger/pull/129",
+          "author": "oliver6661818",
+          "is_draft": false,
+          "state": "open",
+          "mergeable": "MERGEABLE",
+          "merge_state": "CLEAN",
+          "head_sha": "5ca66026f29de94ef7c4d2a04742566fe3ad2926",
+          "created_at": "2026-12-26T01:28:49Z",
+          "updated_at": "2026-12-26T01:59:13Z",
+          "labels": [],
+          "files": [
+            "proposals/formalization-ROW-2026-0002-D2-multicase-envbind.json"
+          ],
+          "checks": [
+            {
+              "name": "draft-shape",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "draft-shape",
               "status": "COMPLETED",
               "conclusion": "SUCCESS"
             }
@@ -196,7 +225,7 @@
   },
   "local": {
     "repo": "cangzeng/agent-math-ledger",
-    "head_sha": "cc6ab146cde83df6c2bbb6dfadb29ce777ed0de1",
+    "head_sha": "322592d5109c0c7890a77f48d617fefb72a40bfa",
     "rows_count": 356,
     "rows_digest": "3f83a1fa0a48cae15f7aeafd688103e64fbd5a74af45d905e546cfb5f9e3c4f0",
     "backlog": {
