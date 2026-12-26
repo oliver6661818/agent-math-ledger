@@ -1,50 +1,14 @@
 {
   "schema": "aml-exception-snapshot-input/v1",
-  "captured_at": "2026-12-26T08:52:28Z",
+  "captured_at": "2026-12-26T09:47:35Z",
   "captured_by": "tools/exception_snapshot.py --fetch",
   "repos": {
     "math": {
       "repo": "cangzeng/agent-math-ledger",
       "default_branch": "main",
-      "head_sha": "ce5c625d8381e95e9c36b41e73231c95322488e6",
-      "head_committed_at": "2026-12-26T07:09:43Z",
+      "head_sha": "ec4b5f2570588c6f36b862cb2e49ebf6b79fc536",
+      "head_committed_at": "2026-12-26T09:35:04Z",
       "open_prs": [
-        {
-          "number": 116,
-          "title": "ROW-2026-0336/T1-recompute: run_once replay of the QGB-02 n<=6 attainer census",
-          "url": "https://github.com/cangzeng/agent-math-ledger/pull/116",
-          "author": "david8881818",
-          "is_draft": false,
-          "state": "open",
-          "mergeable": "MERGEABLE",
-          "merge_state": "CLEAN",
-          "head_sha": "0222329aa346f27277315ce6b9a1632ed42dcf39",
-          "created_at": "2026-12-25T06:46:36Z",
-          "updated_at": "2026-12-26T08:28:01Z",
-          "labels": [],
-          "files": [
-            "submissions/ROW-2026-0336/T1-recompute/origin.json",
-            "submissions/ROW-2026-0336/T1-recompute/receipt.json",
-            "submissions/ROW-2026-0336/T1-recompute/stdout.txt"
-          ],
-          "checks": [
-            {
-              "name": "lean-s2",
-              "status": "COMPLETED",
-              "conclusion": "SKIPPED"
-            },
-            {
-              "name": "pre-gate",
-              "status": "COMPLETED",
-              "conclusion": "SUCCESS"
-            },
-            {
-              "name": "structure",
-              "status": "COMPLETED",
-              "conclusion": "SUCCESS"
-            }
-          ]
-        },
         {
           "number": 129,
           "title": "T2-ACT-ROW-2026-0002-D2: competing candidate definition (multicase env-binding) DRAFT_VALID",
@@ -212,15 +176,15 @@
     "falsification": {
       "repo": "cangzeng/falsification-ledger",
       "default_branch": "main",
-      "head_sha": "7b78ef4c8ad277c828fe94174d15ef32ad7cf16d",
-      "head_committed_at": "2026-12-25T10:18:44Z",
+      "head_sha": "8e1e992b2e60e830fbc63d9529fae8350e2c9bf1",
+      "head_committed_at": "2026-12-26T09:33:56Z",
       "open_prs": [],
       "open_issues": []
     }
   },
   "local": {
     "repo": "cangzeng/agent-math-ledger",
-    "head_sha": "97188b51ddf6478598159f3e2424d472b04d8596",
+    "head_sha": "9f0ff2e3e688e12d347805f04d11bb9e308f53fb",
     "rows_count": 356,
     "rows_digest": "3f83a1fa0a48cae15f7aeafd688103e64fbd5a74af45d905e546cfb5f9e3c4f0",
     "backlog": {

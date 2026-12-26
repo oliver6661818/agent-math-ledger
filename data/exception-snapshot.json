@@ -1,18 +1,18 @@
 {
   "schema": "aml-exception-snapshot/v1",
   "derived_only": true,
-  "as_of": "2026-12-26T08:52:28Z",
+  "as_of": "2026-12-26T09:47:35Z",
   "inputs": {
     "pinned_input": "data/exception-snapshot-input.json",
-    "pinned_input_sha256": "5eb907073cc0f19bbf2789893f172f3e3cc21702e871905129f0193992668b8a",
+    "pinned_input_sha256": "9403d5682444f09be07319c53e3af1730fbdaed9b4cc8cee7bfb9f0ca9344012",
     "generator": "tools/exception_snapshot.py",
     "generator_sha256": "cc4c27d8299f85cb03387fac5ad2ff0f10422f611d66a4498f0341b116dd3206"
   },
   "note": "Derived from a pinned input snapshot; desktop report only, not a gate and not a state change.",
   "counts": {
-    "open_pr_total": 2,
+    "open_pr_total": 1,
     "open_pr_by_class": {
-      "R1": 2,
+      "R1": 1,
       "R2": 0,
       "R3": 0,
       "R4": 0,
@@ -41,49 +41,6 @@
     "open_board_drift": 4
   },
   "open_prs": [
-    {
-      "repo_key": "math",
-      "repo": "cangzeng/agent-math-ledger",
-      "number": 116,
-      "title": "ROW-2026-0336/T1-recompute: run_once replay of the QGB-02 n<=6 attainer census",
-      "url": "https://github.com/cangzeng/agent-math-ledger/pull/116",
-      "author": "david8881818",
-      "is_draft": false,
-      "mergeable": "MERGEABLE",
-      "merge_state": "CLEAN",
-      "head_sha": "0222329aa346f27277315ce6b9a1632ed42dcf39",
-      "labels": [],
-      "files": [
-        "submissions/ROW-2026-0336/T1-recompute/origin.json",
-        "submissions/ROW-2026-0336/T1-recompute/receipt.json",
-        "submissions/ROW-2026-0336/T1-recompute/stdout.txt"
-      ],
-      "checks": [
-        {
-          "name": "lean-s2",
-          "status": "COMPLETED",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "pre-gate",
-          "status": "COMPLETED",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "structure",
-          "status": "COMPLETED",
-          "conclusion": "SUCCESS"
-        }
-      ],
-      "checks_text": "lean-s2=COMPLETED/SKIPPED, pre-gate=COMPLETED/SUCCESS, structure=COMPLETED/SUCCESS",
-      "class_id": "R1",
-      "class_label": "可合并外部收据",
-      "blocker": "等待 registrar 判词；不改行状态",
-      "action": "判词 + 合并",
-      "cost": "1 次判词 + 1 次合并",
-      "failed_checks": [],
-      "pending_checks": []
-    },
     {
       "repo_key": "math",
       "repo": "cangzeng/agent-math-ledger",
